@@ -1,0 +1,3 @@
+Feature,Role,n,Missing,Unique values,Top-3 values
+IL_name,Input,116,0,27,[TEA][HSO4](25) | [BMIM]Cl(24) | [HBim][HSO4](13)
+Biomass,Input,116,0,19,Miscanthus(23) | Pine(13) | Rice straw(10)
