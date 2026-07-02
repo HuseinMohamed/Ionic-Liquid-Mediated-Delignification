@@ -136,21 +136,21 @@
       200
     ],
     "test_r2_per_seed": [
-      0.832,
-      0.5948,
-      0.5192,
-      0.6595,
-      0.7326,
-      0.7226,
-      0.585,
-      0.7788,
-      0.7137,
-      0.5543
+      0.8073,
+      0.5846,
+      0.5978,
+      0.6075,
+      0.7676,
+      0.6517,
+      0.4597,
+      0.7571,
+      0.754,
+      0.5153
     ],
-    "mean_r2": 0.6693,
-    "std_r2": 0.0979,
-    "min_r2": 0.5192,
-    "max_r2": 0.832
+    "mean_r2": 0.6503,
+    "std_r2": 0.1114,
+    "min_r2": 0.4597,
+    "max_r2": 0.8073
   },
   "stacking_ensemble": {
     "base_models": [
@@ -159,15 +159,15 @@
       "RF"
     ],
     "meta_learner_weights": {
-      "XGBoost": 0.3521,
-      "CatBoost": 0.3454,
-      "RF": 0.3009
+      "XGBoost": 0.3804,
+      "CatBoost": 0.3356,
+      "RF": 0.2892
     },
     "meta_learner_alpha": 500.0,
-    "test_r2": 0.7191,
-    "oof_r2": 0.5328,
-    "rmse_pct": 5.4035,
-    "mae_pct": 3.6909,
+    "test_r2": 0.7397,
+    "oof_r2": 0.5386,
+    "rmse_pct": 5.2012,
+    "mae_pct": 3.5847,
     "selected_as_final": false
   },
   "rsm_vs_ml_comparison": {
@@ -182,60 +182,60 @@
     "residual_threshold": 3.0,
     "train_inside_ad": 84,
     "train_total": 92,
-    "test_inside_ad": 11,
+    "test_inside_ad": 14,
     "test_total": 24,
-    "test_r2_inside_ad": 0.9531,
-    "test_mae_inside_ad": 1.0437
+    "test_r2_inside_ad": 0.9473,
+    "test_mae_inside_ad": 1.4703
   },
   "statistical_tests": {
-    "friedman_chi2": 8.56,
-    "friedman_p": 0.073089,
+    "friedman_chi2": 7.84,
+    "friedman_p": 0.097618,
     "wilcoxon_vs_best": {
       "CatBoost": {
         "mean_r2": 0.4709,
-        "delta": 0.0759,
-        "p_value": 0.0966796875,
+        "delta": 0.0703,
+        "p_value": 0.1376953125,
         "significance": "ns"
       },
       "GBM": {
         "mean_r2": 0.4188,
-        "delta": 0.128,
-        "p_value": 0.1162109375,
+        "delta": 0.1224,
+        "p_value": 0.2783203125,
         "significance": "ns"
       },
       "RF": {
         "mean_r2": 0.5183,
-        "delta": 0.0285,
-        "p_value": 0.24609375,
+        "delta": 0.0229,
+        "p_value": 0.2783203125,
         "significance": "ns"
       },
       "SVR": {
         "mean_r2": 0.4013,
-        "delta": 0.1455,
-        "p_value": 0.009765625,
+        "delta": 0.1399,
+        "p_value": 0.0029296875,
         "significance": "**"
       }
     }
   },
   "shap_global_importance": {
-    "Hemi_x_Temp": 3.1567,
-    "Biomass": 1.3205,
-    "Temp": 0.7359,
-    "Hemicellulose": 0.7062,
-    "Lignin": 0.7012,
-    "Temp_x_Time": 0.6027,
-    "MW": 0.5929,
-    "Density": 0.5798,
-    "MW_x_Lignin": 0.4463,
-    "IL_name": 0.4433,
-    "Lignin_ratio": 0.4199,
-    "Time": 0.3584,
-    "Cellulose": 0.3351,
-    "Temp_x_SL": 0.3263,
-    "Melting_pt": 0.2195,
-    "Particle_size": 0.1941,
-    "SL_ratio": 0.1739,
-    "Extractives": 0.1627
+    "Hemi_x_Temp": 3.1103,
+    "Biomass": 2.0149,
+    "Hemicellulose": 0.9719,
+    "Temp": 0.7505,
+    "IL_name": 0.6508,
+    "Temp_x_Time": 0.6154,
+    "Lignin": 0.6092,
+    "MW": 0.5555,
+    "Density": 0.5024,
+    "MW_x_Lignin": 0.4757,
+    "Lignin_ratio": 0.3506,
+    "Particle_size": 0.1979,
+    "Cellulose": 0.1821,
+    "Melting_pt": 0.168,
+    "Time": 0.1677,
+    "Extractives": 0.1504,
+    "Temp_x_SL": 0.1181,
+    "SL_ratio": 0.0684
   },
   "overfitting_gap_robustness_checks": {
     "description": "Robustness checks performed in response to Reviewer 3, Comment 6",
@@ -255,55 +255,55 @@
       },
       {
         "n_features": 17,
-        "dropped": "Extractives",
-        "Train R²": 0.963,
-        "Test R²": 0.715,
-        "CV R²": 0.488,
+        "dropped": "SL_ratio",
+        "Train R²": 0.965,
+        "Test R²": 0.747,
+        "CV R²": 0.491,
         "Gap": 0.475
       },
       {
         "n_features": 16,
-        "dropped": "SL_ratio",
-        "Train R²": 0.958,
-        "Test R²": 0.692,
-        "CV R²": 0.534,
-        "Gap": 0.424
+        "dropped": "Temp_x_SL",
+        "Train R²": 0.959,
+        "Test R²": 0.682,
+        "CV R²": 0.516,
+        "Gap": 0.442
       },
       {
         "n_features": 15,
-        "dropped": "Particle_size",
-        "Train R²": 0.956,
-        "Test R²": 0.75,
-        "CV R²": 0.547,
-        "Gap": 0.409
+        "dropped": "Extractives",
+        "Train R²": 0.97,
+        "Test R²": 0.655,
+        "CV R²": 0.489,
+        "Gap": 0.481
       },
       {
         "n_features": 14,
-        "dropped": "Melting_pt",
-        "Train R²": 0.969,
-        "Test R²": 0.696,
-        "CV R²": 0.516,
-        "Gap": 0.453
+        "dropped": "Time",
+        "Train R²": 0.935,
+        "Test R²": 0.691,
+        "CV R²": 0.539,
+        "Gap": 0.396
       },
       {
         "n_features": 13,
-        "dropped": "Temp_x_SL",
-        "Train R²": 0.951,
-        "Test R²": 0.719,
-        "CV R²": 0.511,
-        "Gap": 0.44
+        "dropped": "Melting_pt",
+        "Train R²": 0.943,
+        "Test R²": 0.741,
+        "CV R²": 0.523,
+        "Gap": 0.421
       },
       {
         "n_features": 12,
         "dropped": "Cellulose",
-        "Train R²": 0.946,
-        "Test R²": 0.661,
-        "CV R²": 0.527,
-        "Gap": 0.42
+        "Train R²": 0.93,
+        "Test R²": 0.718,
+        "CV R²": 0.563,
+        "Gap": 0.366
       },
       {
         "n_features": 11,
-        "dropped": "Time",
+        "dropped": "Particle_size",
         "Train R²": 0.944,
         "Test R²": 0.732,
         "CV R²": 0.503,
@@ -319,47 +319,47 @@
       },
       {
         "n_features": 9,
-        "dropped": "IL_name",
-        "Train R²": 0.94,
-        "Test R²": 0.665,
-        "CV R²": 0.578,
-        "Gap": 0.362
+        "dropped": "MW_x_Lignin",
+        "Train R²": 0.925,
+        "Test R²": 0.755,
+        "CV R²": 0.523,
+        "Gap": 0.402
       },
       {
         "n_features": 8,
-        "dropped": "MW_x_Lignin",
-        "Train R²": 0.947,
-        "Test R²": 0.761,
-        "CV R²": 0.596,
-        "Gap": 0.351
+        "dropped": "Density",
+        "Train R²": 0.921,
+        "Test R²": 0.781,
+        "CV R²": 0.573,
+        "Gap": 0.348
       },
       {
         "n_features": 7,
-        "dropped": "Density",
-        "Train R²": 0.95,
-        "Test R²": 0.763,
-        "CV R²": 0.59,
-        "Gap": 0.36
+        "dropped": "MW",
+        "Train R²": 0.826,
+        "Test R²": 0.742,
+        "CV R²": 0.531,
+        "Gap": 0.295
       },
       {
         "n_features": 6,
-        "dropped": "MW",
-        "Train R²": 0.892,
-        "Test R²": 0.761,
-        "CV R²": 0.594,
-        "Gap": 0.297
+        "dropped": "Lignin",
+        "Train R²": 0.849,
+        "Test R²": 0.762,
+        "CV R²": 0.495,
+        "Gap": 0.354
       },
       {
         "n_features": 5,
         "dropped": "Temp_x_Time",
-        "Train R²": 0.694,
-        "Test R²": 0.667,
-        "CV R²": 0.506,
-        "Gap": 0.188
+        "Train R²": 0.677,
+        "Test R²": 0.596,
+        "CV R²": 0.501,
+        "Gap": 0.176
       },
       {
         "n_features": 4,
-        "dropped": "Lignin",
+        "dropped": "IL_name",
         "Train R²": 0.674,
         "Test R²": 0.604,
         "CV R²": 0.441,
@@ -367,11 +367,11 @@
       },
       {
         "n_features": 3,
-        "dropped": "Hemicellulose",
-        "Train R²": 0.687,
-        "Test R²": 0.525,
-        "CV R²": 0.419,
-        "Gap": 0.269
+        "dropped": "Temp",
+        "Train R²": 0.696,
+        "Test R²": 0.63,
+        "CV R²": 0.349,
+        "Gap": 0.347
       }
     ],
     "pca_dimensionality_reduction_sweep": [
@@ -418,8 +418,8 @@
       },
       {
         "Check": "SHAP feature pruning (best of 18→3)",
-        "Test R²": 0.768,
-        "Gap": 0.188
+        "Test R²": 0.781,
+        "Gap": 0.176
       },
       {
         "Check": "PCA dimensionality reduction (best)",
